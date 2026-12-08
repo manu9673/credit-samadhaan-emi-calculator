@@ -1,95 +1,129 @@
-# Loan EMI Calculator
+# Credit Samadhaan – Loan EMI Calculator
 
-A small, responsive loan EMI calculator built with React and Vite.
+A simple, responsive Loan EMI Calculator built using **React.js and Vite**. This application helps users calculate their monthly loan EMI, total interest and total repayment amount based on their loan details.
 
 ## Features
 
-- Enter loan amount in Indian rupees
-- Enter annual interest rate as a percentage
-- Enter loan tenure in months
-- Validate required fields, positive loan amount, non-negative interest rate, whole-month tenure and supported maximums
-- Calculate monthly EMI, total interest and total payment
-- Handles a 0% interest rate
-- Responsive layout and accessible form labels/error messages
+- Enter loan amount in Indian Rupees (INR).
+- Enter annual interest rate as a percentage.
+- Enter loan tenure in months.
+- Calculate monthly EMI instantly.
+- View total interest and total repayment amount.
+- Interactive loan amount slider.
+- Input validation with clear error messages.
+- Supports 0% interest rate calculations.
+- Responsive and user-friendly interface.
+- Accessible form labels and validation messages.
 
-## Run locally
+## Technologies Used
 
-Requirements: Node.js 18+ and npm.
+- **Frontend:** React.js
+- **Programming Language:** JavaScript
+- **Styling:** CSS
+- **Build Tool:** Vite
 
-```bash
-npm install
-npm run dev
-```
+## Getting Started
 
-Open the local URL printed by Vite (usually http://localhost:5173).
+### Prerequisites
 
-To create a production build:
+Make sure you have the following installed:
+
+- Node.js 18 or above
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd credit-samadhaan-emi-calculator
+   ```
+
+3. Install the dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL provided by Vite, usually:
+
+   `http://localhost:5173`
+
+## Production Build
+
+To create an optimized production build:
 
 ```bash
 npm run build
+```
+
+To preview the production build locally:
+
+```bash
 npm run preview
 ```
 
-## EMI formula
+## EMI Calculation Formula
 
-For a positive monthly interest rate:
+For a positive monthly interest rate, the EMI is calculated using:
 
 `EMI = P × r × (1 + r)^n / ((1 + r)^n − 1)`
 
 Where:
-- `P` = principal loan amount
-- `r` = monthly interest rate = annual rate / 12 / 100
-- `n` = tenure in months
 
-For a 0% interest rate, `EMI = P / n`.
+- **P** = Principal loan amount
+- **r** = Monthly interest rate (Annual rate / 12 / 100)
+- **n** = Loan tenure in months
 
-Total payment is `EMI × n`; total interest is `total payment − P`.
+For a 0% interest rate:
 
-## Validation rules
+`EMI = P / n`
 
-- Loan amount must be greater than 0 and no more than ₹1,00,00,00,000.
+Additional calculations:
+
+- **Total Payment** = EMI × Number of Months
+- **Total Interest** = Total Payment − Principal Amount
+
+## Validation Rules
+
+- Loan amount must be greater than ₹0 and not exceed ₹1,00,00,00,000.
 - Annual interest rate must be between 0% and 100%.
-- Tenure must be a whole number of months between 1 and 600.
+- Loan tenure must be a whole number between 1 and 600 months.
+- Required fields must not be left empty.
+- Invalid inputs display appropriate validation messages.
 
-## Notes
+## Project Structure
 
-This is an educational/sample calculator. Actual lender calculations may differ due to fees, payment dates, rounding and lender-specific terms.
-# Credit Samadhaan – Loan EMI Calculator
-
-A responsive Loan EMI Calculator built using React and Vite.
-
-## Features
-- Enter loan amount, annual interest rate and loan tenure.
-- Calculate monthly EMI.
-- View total interest and total repayment amount.
-- Input validation for incorrect values.
-- Interactive loan amount slider.
-- Responsive user interface.
-
-## Technologies Used
-- React.js
-- JavaScript
-- CSS
-- Vite
-
-## Getting Started
-
-1. Clone the repository:
-   `git clone YOUR_GITHUB_REPOSITORY_URL`
-
-2. Navigate to the project folder:
-   `cd credit-samadhaan-emi-calculator`
-
-3. Install dependencies:
-   `npm install`
-
-4. Start the development server:
-   `npm run dev`
-
-5. Open the local URL displayed in the terminal.
-
-## Build
-Run `npm run build` to create the production build.
+```text
+credit-samadhaan-emi-calculator/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── styles.css
+├── index.html
+├── package.json
+├── package-lock.json
+├── .gitignore
+└── README.md
+```
 
 ## Note
-This calculator provides estimated EMI values. Actual loan payments may vary depending on lender terms, fees and rounding.
+
+This is an educational/sample EMI calculator. Actual loan repayment amounts may vary depending on lender-specific terms, fees, payment dates and rounding methods.
+
+## Author
+
+Abhishek Potghan
